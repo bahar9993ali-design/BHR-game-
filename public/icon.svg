@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#14181f"/>
+  <path d="M56 364 L164 176 L248 278 L334 152 L456 364 Z" fill="#232c3a"/>
+  <path d="M164 176 L196 226 L160 226 Z" fill="#f59e0b" opacity="0.85"/>
+  <path d="M334 152 L368 208 L320 208 Z" fill="#fbbf24" opacity="0.9"/>
+  <path d="M196 512 Q216 360 264 318 Q304 282 288 232 L322 232 Q358 296 300 356 Q272 386 286 512 Z" fill="#334155"/>
+  <path d="M242 496 Q252 406 278 362 Q302 324 304 252" fill="none" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" stroke-dasharray="28 22"/>
+  <rect x="134" y="392" width="244" height="56" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="6"/>
+  <text x="256" y="429" text-anchor="middle" fill="#fbbf24" font-family="sans-serif" font-weight="700" font-size="30" letter-spacing="4">GHAT</text>
+</svg>
